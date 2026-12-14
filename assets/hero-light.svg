@@ -2,34 +2,29 @@
   <title>Anas Erami — Software Developer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="55%" stop-color="#eef2ff"/>
-      <stop offset="100%" stop-color="#fdf4ff"/>
+      <stop offset="0%" stop-color="#F2F0EA"/>
+      <stop offset="55%" stop-color="#EDE6D6"/>
+      <stop offset="100%" stop-color="#F2F0EA"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0891b2"/>
-      <stop offset="55%" stop-color="#2563eb"/>
-      <stop offset="100%" stop-color="#9333ea"/>
-    </linearGradient>
-    <linearGradient id="accent2" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#9333ea"/>
-      <stop offset="100%" stop-color="#db2777"/>
+      <stop offset="0%" stop-color="#B87333"/>
+      <stop offset="100%" stop-color="#8A5A28"/>
     </linearGradient>
     <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0ea5e9"/>
+      <stop offset="0%" stop-color="#D6C5A5"/><stop offset="100%" stop-color="#B87333"/>
     </linearGradient>
     <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#818cf8"/><stop offset="100%" stop-color="#4f46e5"/>
+      <stop offset="0%" stop-color="#34495E"/><stop offset="100%" stop-color="#1C2935"/>
     </linearGradient>
     <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#c084fc"/><stop offset="100%" stop-color="#9333ea"/>
+      <stop offset="0%" stop-color="#B87333"/><stop offset="100%" stop-color="#8A5A28"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0891b2" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#B87333" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#B87333" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#0f172a" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M40 0H0V40" fill="none" stroke="#101820" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
     <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="18"/></filter>
   </defs>
@@ -53,81 +48,54 @@
     .sub{font-family:'Segoe UI',Arial,sans-serif;font-weight:600;letter-spacing:3px}
     .mono{font-family:Consolas,'Courier New',monospace}
   </style>
-
   <rect width="1200" height="540" fill="url(#bg)"/>
   <rect width="1200" height="540" fill="url(#grid)"/>
-  <ellipse cx="180" cy="90" rx="260" ry="140" fill="#22d3ee" opacity="0.18" filter="url(#soft)"/>
-  <ellipse cx="1020" cy="120" rx="280" ry="150" fill="#c084fc" opacity="0.20" filter="url(#soft)"/>
-  <ellipse cx="620" cy="470" rx="340" ry="120" fill="#60a5fa" opacity="0.14" filter="url(#soft)"/>
-
-  <g fill="#0f172a">
+  <ellipse cx="180" cy="90" rx="260" ry="140" fill="#B87333" opacity="0.14" filter="url(#soft)"/>
+  <ellipse cx="1020" cy="120" rx="280" ry="150" fill="#34495E" opacity="0.14" filter="url(#soft)"/>
+  <ellipse cx="620" cy="470" rx="340" ry="120" fill="#D6C5A5" opacity="0.25" filter="url(#soft)"/>
+  <g fill="#101820">
     <circle class="tw" cx="90" cy="70" r="2.5"/><circle class="tw2" cx="210" cy="140" r="2"/>
     <circle class="tw" cx="340" cy="60" r="2"/><circle class="tw2" cx="520" cy="90" r="2.5"/>
     <circle class="tw" cx="760" cy="60" r="2"/><circle class="tw2" cx="900" cy="150" r="2"/>
     <circle class="tw" cx="1080" cy="80" r="2.5"/><circle class="tw2" cx="1140" cy="200" r="2"/>
     <circle class="tw" cx="60" cy="260" r="2"/><circle class="tw2" cx="1120" cy="320" r="2"/>
   </g>
-
   <g class="spin" style="transform-origin:600px 210px">
-    <circle cx="600" cy="210" r="92" fill="none" stroke="url(#accent)" stroke-width="2" class="dash" opacity="0.8"/>
+    <circle cx="600" cy="210" r="92" fill="none" stroke="url(#accent)" stroke-width="2" class="dash" opacity="0.85"/>
   </g>
   <circle cx="600" cy="210" r="78" fill="url(#glow)"/>
-
-  <circle cx="600" cy="210" r="64" fill="#ffffff" stroke="url(#accent)" stroke-width="3"/>
-  <text x="600" y="232" text-anchor="middle" font-size="42" font-weight="800" fill="#0f172a" class="name">AE</text>
-  <circle cx="652" cy="262" r="11" fill="#22c55e" stroke="#ffffff" stroke-width="3" class="pulse"/>
-
-  <text x="600" y="360" text-anchor="middle" font-size="58" fill="#0f172a" class="name">ANAS ERAMI</text>
-  <text x="600" y="392" text-anchor="middle" font-size="15" fill="#0891b2" class="sub">SOFTWARE DEVELOPER  •  CREATIVE CODER</text>
+  <circle cx="600" cy="210" r="64" fill="#101820" stroke="url(#accent)" stroke-width="3"/>
+  <text x="600" y="232" text-anchor="middle" font-size="42" font-weight="800" fill="#F2F0EA" class="name">AE</text>
+  <circle cx="652" cy="262" r="11" fill="#B87333" stroke="#F2F0EA" stroke-width="3" class="pulse"/>
+  <text x="600" y="360" text-anchor="middle" font-size="58" fill="#101820" class="name">ANAS ERAMI</text>
+  <text x="600" y="392" text-anchor="middle" font-size="15" fill="#B87333" class="sub">SOFTWARE DEVELOPER  •  CREATIVE CODER</text>
   <rect x="500" y="408" width="200" height="4" rx="2" fill="url(#accent)"/>
-
   <g class="mono" font-size="13" font-weight="700">
-    <rect x="380" y="428" width="130" height="30" rx="15" fill="#ffffff" fill-opacity="0.85" stroke="#0891b2" stroke-opacity="0.5"/>
-    <text x="445" y="448" text-anchor="middle" fill="#0e7490">&lt;/&gt; Web Dev</text>
-    <rect x="525" y="428" width="150" height="30" rx="15" fill="#ffffff" fill-opacity="0.85" stroke="#9333ea" stroke-opacity="0.5"/>
-    <text x="600" y="448" text-anchor="middle" fill="#7e22ce">⬡ 3D Experiences</text>
-    <rect x="690" y="428" width="130" height="30" rx="15" fill="#ffffff" fill-opacity="0.85" stroke="#2563eb" stroke-opacity="0.5"/>
-    <text x="755" y="448" text-anchor="middle" fill="#1d4ed8">⚡ Always Learning</text>
+    <rect x="380" y="428" width="130" height="30" rx="15" fill="#ffffff" fill-opacity="0.85" stroke="#B87333" stroke-opacity="0.6"/>
+    <text x="445" y="448" text-anchor="middle" fill="#8A5A28">&lt;/&gt; Web Dev</text>
+    <rect x="525" y="428" width="150" height="30" rx="15" fill="#ffffff" fill-opacity="0.85" stroke="#34495E" stroke-opacity="0.6"/>
+    <text x="600" y="448" text-anchor="middle" fill="#1C2935">3D Experiences</text>
+    <rect x="690" y="428" width="130" height="30" rx="15" fill="#ffffff" fill-opacity="0.85" stroke="#D6C5A5" stroke-opacity="0.9"/>
+    <text x="755" y="448" text-anchor="middle" fill="#34495E">Always Learning</text>
   </g>
-
   <g class="float1">
-    <rect x="70" y="150" width="250" height="170" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
-    <rect x="70" y="150" width="250" height="34" rx="14" fill="#f1f5f9"/>
-    <circle cx="92" cy="167" r="6" fill="#ff5f57"/><circle cx="112" cy="167" r="6" fill="#febc2e"/><circle cx="132" cy="167" r="6" fill="#28c840"/>
-    <text x="210" y="172" text-anchor="middle" font-size="11" fill="#64748b" class="mono">anas.dev</text>
+    <rect x="70" y="150" width="250" height="170" rx="14" fill="#ffffff" stroke="#D6C5A5" stroke-width="1.5"/>
+    <rect x="70" y="150" width="250" height="34" rx="14" fill="#101820"/>
+    <circle cx="92" cy="167" r="6" fill="#B87333"/><circle cx="112" cy="167" r="6" fill="#D6C5A5"/><circle cx="132" cy="167" r="6" fill="#34495E"/>
+    <text x="210" y="172" text-anchor="middle" font-size="11" fill="#AAB2B8" class="mono">anas.dev</text>
     <g class="mono" font-size="12">
-      <text x="88" y="208" fill="#db2777">const</text><text x="138" y="208" fill="#2563eb"> anas</text><text x="188" y="208" fill="#64748b"> = {</text>
-      <text x="100" y="232" fill="#7c3aed"> passion</text><text x="172" y="232" fill="#64748b">:</text><text x="182" y="232" fill="#0891b2"> "code",</text>
-      <text x="100" y="256" fill="#7c3aed"> focus</text><text x="148" y="256" fill="#64748b">:</text><text x="158" y="256" fill="#0891b2"> "quality",</text>
-      <text x="100" y="280" fill="#7c3aed"> goal</text><text x="140" y="280" fill="#64748b">:</text><text x="150" y="280" fill="#0891b2"> "impact"</text>
-      <text x="88" y="304" fill="#64748b">};</text>
+      <text x="88" y="208" fill="#B87333">const</text><text x="138" y="208" fill="#101820"> anas</text><text x="188" y="208" fill="#AAB2B8"> = {</text>
+      <text x="100" y="232" fill="#34495E"> passion</text><text x="172" y="232" fill="#AAB2B8">:</text><text x="182" y="232" fill="#101820"> "code",</text>
+      <text x="100" y="256" fill="#34495E"> focus</text><text x="148" y="256" fill="#AAB2B8">:</text><text x="158" y="256" fill="#101820"> "quality",</text>
+      <text x="100" y="280" fill="#34495E"> goal</text><text x="140" y="280" fill="#AAB2B8">:</text><text x="150" y="280" fill="#101820"> "impact"</text>
+      <text x="88" y="304" fill="#AAB2B8">};</text>
     </g>
   </g>
-
-  <g class="float2">
-    <g transform="translate(920,180)">
-      <polygon points="0,-42 36,-21 0,0 -36,-21" fill="url(#cubeTop)"/>
-      <polygon points="-36,-21 0,0 0,42 -36,21" fill="url(#cubeLeft)"/>
-      <polygon points="36,-21 0,0 0,42 36,21" fill="url(#cubeRight)"/>
-    </g>
-  </g>
-  <g class="float3">
-    <g transform="translate(1010,270) scale(0.62)">
-      <polygon points="0,-42 36,-21 0,0 -36,-21" fill="url(#cubeTop)" opacity="0.95"/>
-      <polygon points="-36,-21 0,0 0,42 -36,21" fill="url(#cubeLeft)" opacity="0.95"/>
-      <polygon points="36,-21 0,0 0,42 36,21" fill="url(#cubeRight)" opacity="0.95"/>
-    </g>
-  </g>
-  <g class="float1">
-    <g transform="translate(880,290) scale(0.45)">
-      <polygon points="0,-42 36,-21 0,0 -36,-21" fill="#f0abfc"/>
-      <polygon points="-36,-21 0,0 0,42 -36,21" fill="#c084fc"/>
-      <polygon points="36,-21 0,0 0,42 36,21" fill="#818cf8"/>
-    </g>
-  </g>
-
+  <g class="float2"><g transform="translate(920,180)"><polygon points="0,-42 36,-21 0,0 -36,-21" fill="url(#cubeTop)"/><polygon points="-36,-21 0,0 0,42 -36,21" fill="url(#cubeLeft)"/><polygon points="36,-21 0,0 0,42 36,21" fill="url(#cubeRight)"/></g></g>
+  <g class="float3"><g transform="translate(1010,270) scale(0.62)"><polygon points="0,-42 36,-21 0,0 -36,-21" fill="url(#cubeTop)" opacity="0.95"/><polygon points="-36,-21 0,0 0,42 -36,21" fill="url(#cubeLeft)" opacity="0.95"/><polygon points="36,-21 0,0 0,42 36,21" fill="url(#cubeRight)" opacity="0.95"/></g></g>
+  <g class="float1"><g transform="translate(880,290) scale(0.45)"><polygon points="0,-42 36,-21 0,0 -36,-21" fill="#D6C5A5"/><polygon points="-36,-21 0,0 0,42 -36,21" fill="#34495E"/><polygon points="36,-21 0,0 0,42 36,21" fill="#B87333"/></g></g>
   <g class="wave" opacity="0.9">
-    <path d="M0 500 Q150 470 300 500 T600 500 T900 500 T1200 500 T1500 500 T1800 500 L1800 540 L0 540 Z" fill="url(#accent)" opacity="0.16"/>
-    <path d="M0 512 Q150 486 300 512 T600 512 T900 512 T1200 512 T1500 512 T1800 512 L1800 540 L0 540 Z" fill="url(#accent2)" opacity="0.20"/>
+    <path d="M0 500 Q150 470 300 500 T600 500 T900 500 T1200 500 T1500 500 T1800 500 L1800 540 L0 540 Z" fill="#B87333" opacity="0.14"/>
+    <path d="M0 512 Q150 486 300 512 T600 512 T900 512 T1200 512 T1500 512 T1800 512 L1800 540 L0 540 Z" fill="#34495E" opacity="0.18"/>
   </g>
 </svg>
