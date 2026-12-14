@@ -1,13 +1,4 @@
-<!-- ============================================================
-     ANAS ERAMI — GitHub Profile README  (v2 · palette edition)
-     Palette: Deep Navy #101820 · Dark Navy #1C2935 · Steel Blue #34495E
-              Copper #B87333 · Champagne #D6C5A5 · Warm White #F2F0EA
-              Secondary Gray #AAB2B8
-     Hero: custom animated SVG (light / dark)
-     3D: cube-3d.svg + contrib-city.svg + contribution snake (Actions)
-     ============================================================ -->
 
-<!-- ============ HERO ============ -->
 <a href="https://github.com/anas-2003">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anas-2003/anas-2003/main/assets/hero-dark.svg">
@@ -110,15 +101,12 @@ I love bringing depth to the web — here are some 3D and animated pieces from m
   </tr>
 </table>
 
-**Contribution Snake** — live, regenerated daily by GitHub Actions
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anas-2003/anas-2003/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas-2003/anas-2003/output/github-contribution-grid-snake.svg">
     <img alt="Contribution snake animation eating my GitHub contribution grid" src="https://raw.githubusercontent.com/anas-2003/anas-2003/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
-  <sub>Snake appears after the first workflow run (Actions, Generate snake, Run workflow). It then updates itself every day.</sub>
 </div>
 
 ---
@@ -179,7 +167,7 @@ More on my [repositories page](https://github.com/anas-2003?tab=repositories) �
 
 **Creativity · Passion · Continuous Learning**
 
-<sub>Designed and built by <a href="https://github.com/anas-2003">Anas Erami</a> — animated SVG hero, 3D cube, contribution city and snake.</sub>
+<sub>Designed and built by <a href="https://github.com/anas-2003"> Anas Erami </sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,35:1C2935,65:34495E,100:B87333&height=110&section=footer&animation=fadeIn" alt="Footer wave" width="100%"/>
 
