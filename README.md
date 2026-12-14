@@ -125,15 +125,12 @@ Beyond notebooks — I love depth, motion and clear visuals on the web.
   </tr>
 </table>
 
-**Growing Snake** — gains a segment for every square it eats, regenerated daily by GitHub Actions
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anas-2003/anas-2003/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas-2003/anas-2003/output/github-contribution-grid-snake.svg">
     <img alt="Growing contribution snake animation eating my GitHub contribution grid" src="https://raw.githubusercontent.com/anas-2003/anas-2003/output/github-contribution-grid-snake.svg" width="100%">
   </picture>
-  <sub>Snake appears after the first workflow run (Actions, Generate snake contribution animation, Run workflow). It then updates itself every day.</sub>
 </div>
 
 ---
@@ -181,7 +178,7 @@ Beyond notebooks — I love depth, motion and clear visuals on the web.
 
 **Data · Models · Insight**
 
-<sub>Designed and built by <a href="https://github.com/anas-2003">Anas Erami</a> — animated SVG hero, skill bars, 3D cube, contribution skyline and growing snake.</sub>
+<sub>Designed and built by <a href="https://github.com/anas-2003">Anas Erami</a></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,35:1C2935,65:34495E,100:B87333&height=110&section=footer&animation=fadeIn" alt="Footer wave" width="100%"/>
 
