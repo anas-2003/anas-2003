@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Isometric 3D contribution city skyline">
+  <title>Contribution City — 3D Skyline</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#1e1b4b"/></linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#22d3ee"/><stop offset="100%" stop-color="#0891b2"/></linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#a78bfa"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f472b6"/><stop offset="100%" stop-color="#db2777"/></linearGradient>
+    <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34d399"/><stop offset="100%" stop-color="#059669"/></linearGradient>
+  </defs>
+  <style>
+    .tw{animation:tw 2.8s ease-in-out infinite}
+    .tw2{animation:tw 3.6s ease-in-out infinite reverse}
+    @keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
+    .rise{animation:rise 1.2s ease-out both}
+    @keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:translateY(0);opacity:1}}
+  </style>
+  <rect width="900" height="260" rx="16" fill="url(#sky)"/>
+  <g fill="#ffffff"><circle class="tw" cx="80" cy="40" r="2"/><circle class="tw2" cx="220" cy="28" r="1.6"/><circle class="tw" cx="450" cy="36" r="2"/><circle class="tw2" cx="680" cy="30" r="1.6"/><circle class="tw" cx="820" cy="48" r="2"/></g>
+  <!-- ground -->
+  <polygon points="0,220 900,220 900,260 0,260" fill="#0d1117"/>
+  <polygon points="0,220 900,220 900,228 0,228" fill="#00ffe0" opacity="0.35"/>
+  <!-- isometric buildings: top + left + right faces -->
+  <g class="rise">
+    <polygon points="60,150 90,135 120,150 90,165" fill="#67e8f9"/><polygon points="60,150 90,165 90,220 60,205" fill="url(#b1)"/><polygon points="120,150 90,165 90,220 120,205" fill="#155e75"/>
+  </g>
+  <g class="rise" style="animation-delay:.1s">
+    <polygon points="140,110 175,92 210,110 175,128" fill="#c4b5fd"/><polygon points="140,110 175,128 175,220 140,202" fill="url(#b2)"/><polygon points="210,110 175,128 175,220 210,202" fill="#4c1d95"/>
+  </g>
+  <g class="rise" style="animation-delay:.2s">
+    <polygon points="235,170 262,156 289,170 262,184" fill="#f9a8d4"/><polygon points="235,170 262,184 262,220 235,206" fill="url(#b3)"/><polygon points="289,170 262,184 262,220 289,206" fill="#831843"/>
+  </g>
+  <g class="rise" style="animation-delay:.3s">
+    <polygon points="315,80 355,60 395,80 355,100" fill="#6ee7b7"/><polygon points="315,80 355,100 355,220 315,200" fill="url(#b4)"/><polygon points="395,80 355,100 355,220 395,200" fill="#064e3b"/>
+  </g>
+  <g class="rise" style="animation-delay:.4s">
+    <polygon points="420,130 452,114 484,130 452,146" fill="#67e8f9"/><polygon points="420,130 452,146 452,220 420,204" fill="url(#b1)"/><polygon points="484,130 452,146 452,220 484,204" fill="#155e75"/>
+  </g>
+  <g class="rise" style="animation-delay:.5s">
+    <polygon points="505,95 542,76 579,95 542,114" fill="#c4b5fd"/><polygon points="505,95 542,114 542,220 505,201" fill="url(#b2)"/><polygon points="579,95 542,114 542,220 579,201" fill="#4c1d95"/>
+  </g>
+  <g class="rise" style="animation-delay:.6s">
+    <polygon points="600,160 628,146 656,160 628,174" fill="#f9a8d4"/><polygon points="600,160 628,174 628,220 600,206" fill="url(#b3)"/><polygon points="656,160 628,174 628,220 656,206" fill="#831843"/>
+  </g>
+  <g class="rise" style="animation-delay:.7s">
+    <polygon points="680,105 715,87 750,105 715,123" fill="#6ee7b7"/><polygon points="680,105 715,123 715,220 680,202" fill="url(#b4)"/><polygon points="750,105 715,123 715,220 750,202" fill="#064e3b"/>
+  </g>
+  <g class="rise" style="animation-delay:.8s">
+    <polygon points="770,145 800,130 830,145 800,160" fill="#67e8f9"/><polygon points="770,145 800,160 800,220 770,205" fill="url(#b1)"/><polygon points="830,145 800,160 800,220 830,205" fill="#155e75"/>
+  </g>
+  <!-- lit windows -->
+  <g fill="#fef08a">
+    <rect class="tw" x="168" y="150" width="6" height="6"/><rect class="tw2" x="168" y="170" width="6" height="6"/><rect class="tw" x="348" y="130" width="6" height="6"/><rect class="tw2" x="348" y="155" width="6" height="6"/>
+    <rect class="tw" x="535" y="140" width="6" height="6"/><rect class="tw2" x="708" y="150" width="6" height="6"/><rect class="tw" x="708" y="175" width="6" height="6"/><rect class="tw2" x="445" y="170" width="6" height="6"/>
+  </g>
+  <text x="450" y="248" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#94a3b8">EVERY COMMIT BUILDS THE CITY</text>
+</svg>
