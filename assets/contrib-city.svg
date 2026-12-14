@@ -1,56 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Isometric 3D contribution city skyline">
-  <title>Contribution City — 3D Skyline</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Contribution skyline bar chart">
+  <title>Contribution Skyline — every commit is a floor</title>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#101820"/><stop offset="100%" stop-color="#1C2935"/></linearGradient>
-    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B87333"/><stop offset="100%" stop-color="#7A4A20"/></linearGradient>
-    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34495E"/><stop offset="100%" stop-color="#1C2935"/></linearGradient>
-    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6C5A5"/><stop offset="100%" stop-color="#B87333"/></linearGradient>
-    <linearGradient id="b4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#AAB2B8"/><stop offset="100%" stop-color="#34495E"/></linearGradient>
+    <linearGradient id="barA" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#D6C5A5"/><stop offset="100%" stop-color="#B87333"/></linearGradient>
+    <linearGradient id="barB" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B87333"/><stop offset="100%" stop-color="#7A4A20"/></linearGradient>
+    <linearGradient id="barC" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#AAB2B8"/><stop offset="100%" stop-color="#34495E"/></linearGradient>
   </defs>
   <style>
-    .tw{animation:tw 2.8s ease-in-out infinite}
-    .tw2{animation:tw 3.6s ease-in-out infinite reverse}
-    @keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}
-    .rise{animation:rise 1.2s ease-out both}
-    @keyframes rise{from{transform:translateY(18px);opacity:0}to{transform:translateY(0);opacity:1}}
+    .rise{transform-box:view-box;animation:rise 4.6s ease-in-out infinite}
+    @keyframes rise{0%{transform:scaleY(0)}48%{transform:scaleY(1)}92%{transform:scaleY(1)}99%{transform:scaleY(0)}100%{transform:scaleY(0)}}
+    .tw{animation:tw 3s ease-in-out infinite}
+    .tw2{animation:tw 4s ease-in-out infinite reverse}
+    @keyframes tw{0%,100%{opacity:.3}50%{opacity:1}}
+    .blink{animation:blink 2s ease-in-out infinite}
+    @keyframes blink{0%,100%{opacity:.4}50%{opacity:1}}
+    .lbl{font-family:'Segoe UI',Arial,sans-serif;font-weight:700;letter-spacing:3px}
+    .mono{font-family:Consolas,'Courier New',monospace}
   </style>
-  <rect width="900" height="260" rx="16" fill="url(#sky)"/>
-  <g fill="#F2F0EA"><circle class="tw" cx="80" cy="40" r="2"/><circle class="tw2" cx="220" cy="28" r="1.6"/><circle class="tw" cx="450" cy="36" r="2"/><circle class="tw2" cx="680" cy="30" r="1.6"/><circle class="tw" cx="820" cy="48" r="2"/></g>
-  <!-- ground -->
-  <polygon points="0,220 900,220 900,260 0,260" fill="#101820"/>
-  <polygon points="0,220 900,220 900,228 0,228" fill="#B87333" opacity="0.5"/>
-  <!-- isometric buildings: top + left + right faces -->
-  <g class="rise">
-    <polygon points="60,150 90,135 120,150 90,165" fill="#D6C5A5"/><polygon points="60,150 90,165 90,220 60,205" fill="url(#b1)"/><polygon points="120,150 90,165 90,220 120,205" fill="#5E3A1A"/>
+  <rect width="900" height="280" rx="16" fill="url(#sky)"/>
+  <g fill="#F2F0EA">
+    <circle class="tw" cx="120" cy="34" r="2"/><circle class="tw2" cx="420" cy="26" r="1.6"/>
+    <circle class="tw" cx="700" cy="40" r="2"/><circle class="tw2" cx="850" cy="30" r="1.6"/>
   </g>
-  <g class="rise" style="animation-delay:.1s">
-    <polygon points="140,110 175,92 210,110 175,128" fill="#AAB2B8"/><polygon points="140,110 175,128 175,220 140,202" fill="url(#b2)"/><polygon points="210,110 175,128 175,220 210,202" fill="#101820"/>
+  <text x="700" y="64" class="lbl" font-size="13" fill="#D6C5A5">CONTRIBUTION</text>
+  <text x="700" y="86" class="lbl" font-size="13" fill="#D6C5A5">SKYLINE</text>
+  <text x="700" y="136" font-family="'Segoe UI',Arial,sans-serif" font-size="44" font-weight="800" fill="#B87333">61</text>
+  <text x="758" y="136" class="mono" font-size="13" fill="#AAB2B8">commits</text>
+  <text x="700" y="166" class="mono" font-size="13" fill="#AAB2B8">16 active days</text>
+  <text x="700" y="192" class="mono" font-size="12" fill="#AAB2B8">every commit is a floor</text>
+  <g stroke="#34495E" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 6">
+    <line x1="76" y1="70" x2="660" y2="70"/>
+    <line x1="76" y1="127" x2="660" y2="127"/>
+    <line x1="76" y1="183" x2="660" y2="183"/>
   </g>
-  <g class="rise" style="animation-delay:.2s">
-    <polygon points="235,170 262,156 289,170 262,184" fill="#F2F0EA"/><polygon points="235,170 262,184 262,220 235,206" fill="url(#b3)"/><polygon points="289,170 262,184 262,220 289,206" fill="#8A5A28"/>
+  <g class="mono" font-size="10" fill="#AAB2B8" text-anchor="end">
+    <text x="66" y="74">150</text>
+    <text x="66" y="131">100</text>
+    <text x="66" y="187">50</text>
+    <text x="66" y="244">0</text>
   </g>
-  <g class="rise" style="animation-delay:.3s">
-    <polygon points="315,80 355,60 395,80 355,100" fill="#F2F0EA"/><polygon points="315,80 355,100 355,220 315,200" fill="url(#b4)"/><polygon points="395,80 355,100 355,220 395,200" fill="#1C2935"/>
+  <line x1="76" y1="40" x2="76" y2="240" stroke="#AAB2B8" stroke-width="1.5"/>
+  <line x1="76" y1="240" x2="668" y2="240" stroke="#B87333" stroke-width="2"/>
+  <g>
+    <rect class="rise" x="100" y="180" width="46" height="60" rx="4" fill="url(#barA)" style="transform-origin:100px 240px;animation-delay:0s"/>
+    <rect class="rise" x="162" y="145" width="46" height="95" rx="4" fill="url(#barB)" style="transform-origin:162px 240px;animation-delay:.18s"/>
+    <rect class="rise" x="224" y="200" width="46" height="40" rx="4" fill="url(#barC)" style="transform-origin:224px 240px;animation-delay:.36s"/>
+    <rect class="rise" x="286" y="110" width="46" height="130" rx="4" fill="url(#barA)" style="transform-origin:286px 240px;animation-delay:.54s"/>
+    <rect class="rise" x="348" y="165" width="46" height="75" rx="4" fill="url(#barB)" style="transform-origin:348px 240px;animation-delay:.72s"/>
+    <rect class="rise" x="410" y="130" width="46" height="110" rx="4" fill="url(#barA)" style="transform-origin:410px 240px;animation-delay:.9s"/>
+    <rect class="rise" x="472" y="185" width="46" height="55" rx="4" fill="url(#barC)" style="transform-origin:472px 240px;animation-delay:1.08s"/>
+    <rect class="rise" x="534" y="90" width="46" height="150" rx="4" fill="url(#barB)" style="transform-origin:534px 240px;animation-delay:1.26s"/>
+    <rect class="rise" x="596" y="155" width="46" height="85" rx="4" fill="url(#barA)" style="transform-origin:596px 240px;animation-delay:1.44s"/>
   </g>
-  <g class="rise" style="animation-delay:.4s">
-    <polygon points="420,130 452,114 484,130 452,146" fill="#D6C5A5"/><polygon points="420,130 452,146 452,220 420,204" fill="url(#b1)"/><polygon points="484,130 452,146 452,220 484,204" fill="#5E3A1A"/>
+  <g fill="#F2F0EA">
+    <rect class="tw" x="176" y="170" width="7" height="7" rx="1.5"/>
+    <rect class="tw2" x="176" y="196" width="7" height="7" rx="1.5"/>
+    <rect class="tw" x="300" y="130" width="7" height="7" rx="1.5"/>
+    <rect class="tw2" x="300" y="160" width="7" height="7" rx="1.5"/>
+    <rect class="tw" x="300" y="190" width="7" height="7" rx="1.5"/>
+    <rect class="tw2" x="424" y="150" width="7" height="7" rx="1.5"/>
+    <rect class="tw" x="424" y="182" width="7" height="7" rx="1.5"/>
+    <rect class="tw" x="548" y="110" width="7" height="7" rx="1.5"/>
+    <rect class="tw2" x="548" y="142" width="7" height="7" rx="1.5"/>
+    <rect class="tw" x="548" y="174" width="7" height="7" rx="1.5"/>
+    <rect class="tw2" x="610" y="176" width="7" height="7" rx="1.5"/>
+    <rect class="tw" x="114" y="200" width="7" height="7" rx="1.5"/>
   </g>
-  <g class="rise" style="animation-delay:.5s">
-    <polygon points="505,95 542,76 579,95 542,114" fill="#AAB2B8"/><polygon points="505,95 542,114 542,220 505,201" fill="url(#b2)"/><polygon points="579,95 542,114 542,220 579,201" fill="#101820"/>
+  <g stroke="#D6C5A5" stroke-width="2" stroke-linecap="round">
+    <line x1="557" y1="90" x2="557" y2="74"/>
   </g>
-  <g class="rise" style="animation-delay:.6s">
-    <polygon points="600,160 628,146 656,160 628,174" fill="#F2F0EA"/><polygon points="600,160 628,174 628,220 600,206" fill="url(#b3)"/><polygon points="656,160 628,174 628,220 656,206" fill="#8A5A28"/>
-  </g>
-  <g class="rise" style="animation-delay:.7s">
-    <polygon points="680,105 715,87 750,105 715,123" fill="#F2F0EA"/><polygon points="680,105 715,123 715,220 680,202" fill="url(#b4)"/><polygon points="750,105 715,123 715,220 750,202" fill="#1C2935"/>
-  </g>
-  <g class="rise" style="animation-delay:.8s">
-    <polygon points="770,145 800,130 830,145 800,160" fill="#D6C5A5"/><polygon points="770,145 800,160 800,220 770,205" fill="url(#b1)"/><polygon points="830,145 800,160 800,220 830,205" fill="#5E3A1A"/>
-  </g>
-  <!-- lit windows -->
-  <g fill="#D6C5A5">
-    <rect class="tw" x="168" y="150" width="6" height="6"/><rect class="tw2" x="168" y="170" width="6" height="6"/><rect class="tw" x="348" y="130" width="6" height="6"/><rect class="tw2" x="348" y="155" width="6" height="6"/>
-    <rect class="tw" x="535" y="140" width="6" height="6"/><rect class="tw2" x="708" y="150" width="6" height="6"/><rect class="tw" x="708" y="175" width="6" height="6"/><rect class="tw2" x="445" y="170" width="6" height="6"/>
-  </g>
-  <text x="450" y="248" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#AAB2B8">EVERY COMMIT BUILDS THE CITY</text>
+  <circle class="blink" cx="557" cy="70" r="4" fill="#B87333"/>
+  <text x="76" y="266" class="lbl" font-size="11" fill="#AAB2B8">WEEKLY OUTPUT &#183; LAST 9 WEEKS</text>
+  <rect x="0.75" y="0.75" width="898.5" height="278.5" rx="15.25" fill="none" stroke="#B87333" stroke-width="1.5" opacity="0.6"/>
 </svg>

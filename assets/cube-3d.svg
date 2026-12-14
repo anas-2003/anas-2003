@@ -1,38 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Rotating 3D cube">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340" role="img" aria-label="Rotating 3D cube">
   <title>3D Cube — HTML / CSS / JS</title>
   <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101820"/>
+      <stop offset="100%" stop-color="#1C2935"/>
+    </linearGradient>
     <linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F2F0EA"/><stop offset="100%" stop-color="#D6C5A5"/></linearGradient>
     <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#34495E"/><stop offset="100%" stop-color="#1C2935"/></linearGradient>
     <linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B87333"/><stop offset="100%" stop-color="#8A5A28"/></linearGradient>
-    <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#B87333" stop-opacity="0.32"/><stop offset="100%" stop-color="#B87333" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#B87333" stop-opacity="0.3"/><stop offset="100%" stop-color="#B87333" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#F2F0EA" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
   </defs>
   <style>
-    .bob{animation:bob 4s ease-in-out infinite}
-    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-    .spin{transform-origin:200px 150px;animation:spin 16s linear infinite}
-    @keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-    .tw{animation:tw 2.6s ease-in-out infinite}
-    @keyframes tw{0%,100%{opacity:.3}50%{opacity:1}}
-    .shadow{animation:sh 4s ease-in-out infinite}
-    @keyframes sh{0%,100%{transform:scaleX(1);opacity:.35}50%{transform:scaleX(.8);opacity:.2}}
+    .bob{animation:bob 4.5s ease-in-out infinite}
+    @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    .orbit{transform-origin:200px 165px;animation:orbit 10s linear infinite}
+    @keyframes orbit{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    .orbit2{transform-origin:200px 165px;animation:orbit 16s linear infinite reverse}
+    @keyframes orbit2{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+    .tw{animation:tw 2.8s ease-in-out infinite}
+    .tw2{animation:tw 3.8s ease-in-out infinite reverse}
+    @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+    .refl{animation:reflbob 4.5s ease-in-out infinite}
+    @keyframes reflbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+    .name{font-family:'Segoe UI',Arial,sans-serif;font-weight:700;letter-spacing:2.5px}
+    .mono{font-family:Consolas,'Courier New',monospace}
   </style>
-  <ellipse cx="200" cy="150" rx="150" ry="110" fill="url(#g)"/>
-  <g class="spin" opacity="0.6">
-    <circle cx="200" cy="150" r="118" fill="none" stroke="#B87333" stroke-width="1.5" stroke-dasharray="4 10"/>
-    <circle cx="200" cy="150" r="96" fill="none" stroke="#D6C5A5" stroke-width="1" stroke-dasharray="2 8"/>
+  <rect width="400" height="340" rx="16" fill="url(#tile)"/>
+  <rect width="400" height="340" rx="16" fill="url(#grid)"/>
+  <rect x="0.75" y="0.75" width="398.5" height="338.5" rx="15.25" fill="none" stroke="#B87333" stroke-width="1.5" opacity="0.7"/>
+  <g fill="#D6C5A5">
+    <circle class="tw" cx="40" cy="46" r="2"/><circle class="tw2" cx="360" cy="60" r="2.5"/>
+    <circle class="tw" cx="70" cy="300" r="2"/><circle class="tw2" cx="340" cy="290" r="2"/>
   </g>
-  <ellipse class="shadow" cx="200" cy="268" rx="90" ry="14" fill="#101820" opacity="0.35"/>
+  <ellipse cx="200" cy="165" rx="140" ry="105" fill="url(#glow)"/>
+  <g class="orbit">
+    <ellipse cx="200" cy="165" rx="132" ry="52" fill="none" stroke="#B87333" stroke-width="1.5" stroke-dasharray="5 7" opacity="0.75" transform="rotate(-18 200 165)"/>
+    <circle cx="78" cy="201" r="5" fill="#D6C5A5"/>
+  </g>
+  <g class="orbit2">
+    <ellipse cx="200" cy="165" rx="118" ry="44" fill="none" stroke="#34495E" stroke-width="1.5" stroke-dasharray="3 9" opacity="0.9" transform="rotate(24 200 165)"/>
+    <circle cx="314" cy="146" r="4" fill="#B87333"/>
+  </g>
+  <g class="refl" opacity="0.16">
+    <g transform="matrix(1 0 0 -1 0 492)">
+      <g transform="translate(200,168)">
+        <polygon points="0,-78 68,-39 0,0 -68,-39" fill="url(#t)"/>
+        <polygon points="-68,-39 0,0 0,78 -68,39" fill="url(#l)"/>
+        <polygon points="68,-39 0,0 0,78 68,39" fill="url(#r)"/>
+      </g>
+    </g>
+  </g>
+  <ellipse cx="200" cy="262" rx="86" ry="12" fill="#101820" opacity="0.55"/>
   <g class="bob">
-    <g transform="translate(200,150)">
+    <g transform="translate(200,168)">
       <polygon points="0,-78 68,-39 0,0 -68,-39" fill="url(#t)"/>
       <polygon points="-68,-39 0,0 0,78 -68,39" fill="url(#l)"/>
       <polygon points="68,-39 0,0 0,78 68,39" fill="url(#r)"/>
-      <polygon points="0,-78 68,-39 0,0 -68,-39" fill="none" stroke="#B87333" stroke-opacity="0.8" stroke-width="1.5"/>
-      <path d="M-68 -39 L0 0 L68 -39 M0 0 L0 78" fill="none" stroke="#D6C5A5" stroke-opacity="0.5" stroke-width="1.5"/>
-      <text x="0" y="-28" text-anchor="middle" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#101820">&lt;/&gt;</text>
+      <polygon points="0,-78 68,-39 0,0 -68,-39" fill="none" stroke="#B87333" stroke-opacity="0.85" stroke-width="1.5"/>
+      <path d="M-68 -39 L0 0 L68 -39 M0 0 L0 78" fill="none" stroke="#D6C5A5" stroke-opacity="0.55" stroke-width="1.5"/>
+      <text x="-34" y="26" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#D6C5A5">&lt;/&gt;</text>
+      <text x="34" y="26" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#101820">01</text>
+      <text x="0" y="-34" text-anchor="middle" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#101820">&#8721;</text>
     </g>
   </g>
-  <circle class="tw" cx="70" cy="60" r="4" fill="#B87333"/><circle class="tw" cx="330" cy="80" r="3" fill="#D6C5A5"/>
-  <circle class="tw" cx="310" cy="230" r="4" fill="#AAB2B8"/><circle class="tw" cx="90" cy="220" r="3" fill="#B87333"/>
-  <text x="200" y="305" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#AAB2B8">3D • HTML • CSS • JS</text>
+  <text x="200" y="316" text-anchor="middle" class="name" font-size="12" fill="#AAB2B8">3D &#183; HTML &#183; CSS &#183; JS</text>
 </svg>
